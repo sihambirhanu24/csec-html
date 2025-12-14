@@ -1,0 +1,26 @@
+body{
+     font-family: Arial, sans-serif;
+}
+img {
+    width: 150px;
+    border-radius: 50%;
+    }
+ button{
+    padding: 10px;
+    background-color: gray;
+    color: white;
+    border: none;
+    cursor: pointer;
+ }
+input, textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+}
+.all {
+    background: white;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+    border-radius: 8px;
+}
